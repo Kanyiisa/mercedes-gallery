@@ -22,9 +22,9 @@ function Sidebar({ classes, selected, onSelect }: Props) {
         flexShrink: 0,
         "& .MuiDrawer-paper": {
            width: 240,
-           backgroundColor: "#000000",
+           backgroundColor: "#ffffff",
              height: "100vh", // Force the sidebar to hit the bottom
-           borderRight: "1px solid #222",
+           borderRight: "1px solid #ffffff",
           display: "flex",
           flexDirection: "column",
           paddingX: 2,
@@ -40,11 +40,11 @@ function Sidebar({ classes, selected, onSelect }: Props) {
             letterSpacing: "0.2rem",
             textTransform: "uppercase",
             fontSize: "1rem",
-            borderBottom: "1px solid #333",
+            borderBottom: "1px solid rgb(0, 0, 0)",
             pb: 2,
           }}
         >
-          Mercedes
+        Mercedes-Benz
         </Typography>
       </Box>
 
@@ -63,14 +63,14 @@ function Sidebar({ classes, selected, onSelect }: Props) {
                 // Styling for when the item is selected
                 "&.Mui-selected": {
                   backgroundColor: "#ffffff",
-                  color: "#000000",
+                  color: "#f8f2f2",
                   "&:hover": {
                     backgroundColor: "#eeeeee",
                   },
                 },
                 // Hover effect for non-selected items
                 "&:hover": {
-                  backgroundColor: "#1a1a1a",
+                  backgroundColor: "#d1d4da",
                   pl: 3, // Subtle "slide right" effect on hover
                 },
               }}
@@ -98,4 +98,4 @@ function Sidebar({ classes, selected, onSelect }: Props) {
   );
 }
 
-export default Sidebar;
+export default Sidebar; 
